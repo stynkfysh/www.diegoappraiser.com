@@ -1,6 +1,6 @@
 # DiegoAppraiser
 
-> San Diego County website of Brian Ward Appraisal. Brian Ward is a California Certified Residential Real Estate Appraiser (since 2004, 7,000+ appraisals) providing private-purpose residential appraisals (date of death, estate and trust, divorce, bankruptcy, tax appeal, family transfer, pre-listing, pre-purchase, insurance, bail bond, immigration, expert witness) throughout San Diego County. Phone (619) 630-9273. Email contact@diegoappraiser.com. Fees from $299. Parent site: https://www.brianward.com/
+> San Diego County website of Brian Ward Appraisal. Brian Ward is a California Certified Residential Real Estate Appraiser (since 2004, 7,000+ appraisals) providing private-purpose residential appraisals (date of death, estate and trust, divorce, bankruptcy, tax appeal, family transfer, pre-listing, pre-purchase, insurance, bail bond, immigration, expert witness) throughout San Diego County. Phone (619) 822-1118. Email contact@diegoappraiser.com. Fees from $299. Parent site: https://www.brianward.com/
 
 ## Key pages
 - [Services](https://www.diegoappraiser.com/services/)
