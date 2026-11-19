@@ -1,0 +1,9 @@
+/contact.html /contact/ 301
+/index.html / 301
+/fees.html /fees/ 301
+/faq.html /faq/ 301
+/about.html /about/ 301
+/areas.html /communities/ 301
+/areas/* /communities/:splat 301
+/pricing /fees/ 301
+/pricing/ /fees/ 301

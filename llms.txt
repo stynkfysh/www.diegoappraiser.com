@@ -1,0 +1,42 @@
+# DiegoAppraiser
+
+> San Diego County website of Brian Ward Appraisal. Brian Ward is a California Certified Residential Real Estate Appraiser (since 2004, 7,000+ appraisals) providing private-purpose residential appraisals (date of death, estate and trust, divorce, bankruptcy, tax appeal, family transfer, pre-listing, pre-purchase, insurance, bail bond, immigration, expert witness) throughout San Diego County. Phone (619) 630-9273. Email contact@diegoappraiser.com. Fees from $299. Parent site: https://www.brianward.com/
+
+## Key pages
+- [Services](https://www.diegoappraiser.com/services/)
+- [Fees](https://www.diegoappraiser.com/fees/)
+- [Regions](https://www.diegoappraiser.com/regions/)
+- [Communities](https://www.diegoappraiser.com/communities/)
+- [FAQ](https://www.diegoappraiser.com/faq/)
+- [Order](https://www.diegoappraiser.com/contact/)
+
+## Services
+- [Date-of-Death Appraisals](https://www.diegoappraiser.com/services/date-of-death/): A look-back valuation that pins down what a San Diego County home was worth on the day the owner died, written for executors, trustees, heirs and the CPA preparing the tax return.
+- [Estate & Trust Appraisals](https://www.diegoappraiser.com/services/estate-and-trust/): Appraisals for trustees, executors, beneficiaries and estate planners who need a credible value to fund a trust, divide assets, settle an estate or plan ahead for one.
+- [Divorce Appraisals](https://www.diegoappraiser.com/services/divorce/): Neutral appraisals of the marital home and other real property for spouses, family law attorneys and mediators working through a California divorce and property division.
+- [Bankruptcy Appraisals](https://www.diegoappraiser.com/services/bankruptcy/): Independent home valuations for debtors, bankruptcy attorneys and trustees handling Chapter 7 and Chapter 13 cases filed in the Southern District of California, written to hold up if challenged.
+- [Tax & Property Tax Appeal Appraisals](https://www.diegoappraiser.com/services/tax/): Appraisals that support Proposition 8 decline-in-value appeals, capital gains basis questions, gift and charitable donation filings, and other tax matters involving San Diego County homes.
+- [Family Transfer & Buyout Appraisals](https://www.diegoappraiser.com/services/family-transfer/): Fair, independent values for transferring a home between relatives, buying out a sibling or co-owner, or planning a Proposition 19 parent-child transfer in San Diego County.
+- [Pre-Listing Appraisals](https://www.diegoappraiser.com/services/pre-listing/): An independent market value before you put your San Diego County home on the market, so you can set a list price on evidence rather than on hope or competing agent pitches.
+- [Pre-Purchase Appraisals](https://www.diegoappraiser.com/services/pre-purchase/): An independent appraisal for buyers who want to know what a San Diego County home is really worth before they make an offer, waive contingencies or pay cash.
+- [Insurance Claim & Dispute Appraisals](https://www.diegoappraiser.com/services/insurance/): Market value appraisals for homeowners, public adjusters and attorneys in San Diego County dealing with fire, water or other property damage, total loss disputes and before-and-after value questions.
+- [Bail Bond Appraisals](https://www.diegoappraiser.com/services/bail-bond/): Fast, independent home appraisals for families, bail agents and attorneys using San Diego County real estate as collateral for a property bond or bail agreement.
+- [Immigration (I-864) Appraisals](https://www.diegoappraiser.com/services/immigration/): Home appraisals for sponsors who want to count real estate equity as an asset on the Form I-864 Affidavit of Support when income alone falls short of the requirement.
+- [Expert Witness & Litigation Support](https://www.diegoappraiser.com/services/expert-witness/): Appraisal reports, report reviews, consulting and expert testimony for attorneys handling residential real estate disputes in San Diego County courts, mediation and private arbitration proceedings across the region.
+
+## Regions
+- [North Coast](https://www.diegoappraiser.com/regions/north-coast/): Oceanside, Carlsbad, La Costa, Encinitas, Leucadia, Cardiff-by-the-Sea, Olivenhain, Solana Beach, Del Mar, Rancho Santa Fe, Fairbanks Ranch
+- [Inland North County](https://www.diegoappraiser.com/regions/inland-north/): Escondido, San Marcos, San Elijo Hills, Lake San Marcos, Vista, Fallbrook, Bonsall, Rainbow, Valley Center, Pauma Valley, Pala, Hidden Meadows, Harmony Grove & Elfin Forest
+- [Poway & the North I-15 Corridor](https://www.diegoappraiser.com/regions/i-15-north/): Poway, Rancho Bernardo, 4S Ranch, Rancho Peñasquitos, Carmel Mountain Ranch, Sabre Springs, Scripps Ranch, Mira Mesa, Black Mountain Ranch, Torrey Highlands, Del Mar Mesa, Carmel Valley, Pacific Highlands Ranch
+- [Coastal San Diego](https://www.diegoappraiser.com/regions/coastal-city/): La Jolla, Bird Rock, Pacific Beach, Mission Beach, Ocean Beach, Point Loma, Bay Park, Bay Ho, Clairemont, University City, Torrey Pines, Coronado
+- [Central San Diego](https://www.diegoappraiser.com/regions/central-city/): City of San Diego, Downtown San Diego, Little Italy, Bankers Hill, Hillcrest, Mission Hills, North Park, South Park, Golden Hill, University Heights, Normal Heights, Kensington, Talmadge, City Heights, Old Town, Mission Valley, Linda Vista, Serra Mesa, Barrio Logan, Logan Heights
+- [Navajo, Tierrasanta & Southeastern San Diego](https://www.diegoappraiser.com/regions/navajo-southeast/): Allied Gardens, Del Cerro, San Carlos, College Area, Tierrasanta, Rolando, Encanto, Paradise Hills, Skyline
+- [South Bay](https://www.diegoappraiser.com/regions/south-bay/): Chula Vista, Eastlake, Otay Ranch, Rancho del Rey, Bonita, National City, Imperial Beach, Otay Mesa, San Ysidro, Nestor
+- [East County](https://www.diegoappraiser.com/regions/east-county/): El Cajon, La Mesa, Lemon Grove, Santee, Lakeside, Spring Valley, Casa de Oro–Mount Helix, Rancho San Diego, Jamul, Alpine, Crest, Harbison Canyon, Granite Hills, Fletcher Hills, Bostonia, Blossom Valley, Grossmont
+- [Backcountry & Desert](https://www.diegoappraiser.com/regions/backcountry/): Ramona, Julian, Santa Ysabel, Warner Springs, Ranchita, Borrego Springs, Pine Valley, Descanso, Guatay, Mount Laguna, Campo, Potrero, Dulzura, Boulevard, Jacumba Hot Springs
+
+## Guides
+- [Choosing Between a Desktop, Drive-By and Standard Report](https://www.diegoappraiser.com/guides/choosing-a-report/)
+- [Retrospective Appraisals: Valuing a Home as of a Past Date](https://www.diegoappraiser.com/guides/retrospective-appraisals/)
+- [Inherited Homes in San Diego County and Proposition 19](https://www.diegoappraiser.com/guides/inherited-homes-prop-19/)
+- [What to Expect on Inspection Day](https://www.diegoappraiser.com/guides/inspection-day/)
