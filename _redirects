@@ -7,3 +7,14 @@
 /areas/* /communities/:splat 301
 /pricing /fees/ 301
 /pricing/ /fees/ 301
+/default.asp / 301
+/about.asp /about/ 301
+/blog.asp /guides/ 301
+/faq.asp /faq/ 301
+/order.asp /contact/ 301
+/pas.asp /services/ 301
+/mb.asp / 301
+/resources.asp /guides/ 301
+/resources2.asp /guides/ 301
+/privacy.asp / 301
+/terms.asp / 301
